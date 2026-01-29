@@ -1,0 +1,16 @@
+{
+  "skills": [
+    {
+      "name": "next-best-practices",
+      "version": "main",
+      "pined_at": "2026-01-28",
+      "description": "Next.js 15 Best Practices and RSC boundaries"
+    },
+    {
+      "name": "premium-ui",
+      "version": "v1.0.0",
+      "pined_at": "2026-01-28",
+      "description": "Design system and visual excellence rules"
+    }
+  ]
+}

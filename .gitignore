@@ -1,0 +1,13 @@
+.aider*
+node_modules/
+.venv/
+.next/
+dist/
+build/
+.DS_Store
+*.log
+.env*
+ai-commander/node_modules/
+ai-commander/.next/
+premium-starter/node_modules/
+premium-starter/.next/
