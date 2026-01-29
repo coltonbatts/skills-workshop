@@ -25,16 +25,16 @@ case $TASK in
         ;;
     review|audit)
         echo "🧐 Using audit script with $MODEL_AUDIT..."
-        ./audit.sh "$MODEL_AUDIT" "$@"
+        /Users/coltonbatts/skills-workshop/skills-workshop/audit.sh "$MODEL_AUDIT" "$@"
         ;;
     manage)
-        ./lm-manage.sh "$@"
+        /Users/coltonbatts/skills-workshop/skills-workshop/lm-manage.sh "$@"
         ;;
     setup)
-        ./setup-workstation.sh
+        /Users/coltonbatts/skills-workshop/skills-workshop/setup-workstation.sh
         ;;
     check)
-        ./check-system.sh
+        /Users/coltonbatts/skills-workshop/skills-workshop/check-system.sh
         ;;
     *)
         echo "Usage: devai [lint|fix|review|audit|manage|setup|check] [args]"
